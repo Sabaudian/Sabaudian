@@ -2,7 +2,7 @@
 - 👨‍🎓 I’m currently following a Master's degree course in Computer Science
 - 🤖 I'm studing at University of Milan (uniMI) focusing on AI topics
 - 📚 I’m interested in improving my knowledge and skills
-- [My Webpage](https://sabaudian.github.io)
+- 🛜 [My Webpage](https://sabaudian.github.io)
 
 <!---
 Sabaudian/Sabaudian is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
